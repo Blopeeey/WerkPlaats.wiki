@@ -2,7 +2,10 @@
 
 # Usage
 ## Including the component
-The component is automatically included in any twig template that extends `base.html.twig`.
+The component is automatically included in any twig template that extends `base.html.twig`, but if you want to include the component somewhere else, you can do it with:
+```twig
+{% include 'components/nav.html.twig' with {navType:navType} %}
+```
 
 ## Setting the navigation type
 Inside your twig template, you can set a variable named `navType`. Here you can set what type of navigation the page requires. If the value is not recognised or if the variable is not set, the navigation will be rendered as default navigation.
