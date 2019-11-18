@@ -3,4 +3,5 @@
   * [[header|header.html.twig]]
   * [[nav|nav.html.twig]]
   * [[partners|partnerssection.html.twig]]
+  * [[video|video.html.twig]]
   * [[videosection|videosection.html.twig]]
