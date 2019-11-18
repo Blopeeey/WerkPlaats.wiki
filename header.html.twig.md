@@ -3,13 +3,36 @@
 ```twig
 {% include 'components/header.html.twig'
     with {
-        title:"Sample title",
-        text:"memento mori",
+        title:"Example Title",
+        text:"Memento Mori",
         button:{
             text:"Read more",
             link:"route"
         },
-        video:asset('images/example.mp4')
+        video:{
+            files:[
+                {
+                    "file": asset(''),
+                    "type": "mp4"
+                },
+                {
+                    "file": asset(''),
+                    "type": "ogg"
+                },
+            ],
+            captions:[
+                {
+                    "file": asset(''),
+                    "lang": "en"
+                },
+            ],
+            descriptions:[
+                {
+                    "file": asset(''),
+                    "lang": "en"
+                },
+            ]
+        }
     }
 %}
 ```
