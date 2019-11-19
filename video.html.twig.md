@@ -1,7 +1,7 @@
 **video.html.twig** renders a video that you can put on a page or inside another component. The video is an HTML video element, with the `video` class. The component also offers the possibility to add captions and descriptions.
 
 # Usage
-## Direct Usage
+## Direct usage
 You can add files to the video component. The files are ordered as you order them in the component. Each file must have an asset specified in the `file` field, as well as a file type in the `type` field. Both the captions and the descriptions require a file in the `file` field and a language in the `lang` field.
 ```twig
 {% include 'components/video.html.twig'
